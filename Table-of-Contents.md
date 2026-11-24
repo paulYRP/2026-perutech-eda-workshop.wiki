@@ -1,5 +1,3 @@
-## Workshop Overview
-
 This workshop introduces the foundations of data analysis using R, progressing from exploratory analysis and visualisation to statistical inference and linear regression.
 
 **Source acknowledgement:** The workshop content is adapted from *Exploratory Data Analysis Using R* by Ronald K. Pearson (2018), with additional material informed by Wickham (2014, 2017) and Wickham and Grolemund (2017).
