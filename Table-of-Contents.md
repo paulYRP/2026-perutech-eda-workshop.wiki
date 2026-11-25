@@ -4,7 +4,13 @@ This workshop introduces the foundations of data analysis using R, progressing f
 
 ---
 
-## 1. Introduction
+## Unofficial start - 10 min
+
+## Welcome - 5 min
+
+## Roadmap - 5 min
+
+## 1. Introduction - 30 min
 
 This section introduces the purpose of data analysis, fundamental concepts and the use of R for exploring and visualising datasets.
 
@@ -27,7 +33,7 @@ This section introduces the purpose of data analysis, fundamental concepts and t
 
 ---
 
-## 2. Exploratory Data Analysis
+## 2. Exploratory Data Analysis - 40 min
 
 This section introduces a structured approach to examining datasets, summarising numerical information, detecting anomalies and investigating relationships between variables.
 
@@ -62,6 +68,8 @@ This section introduces statistical hypothesis testing and the interpretation of
 This section introduces linear regression to investigate relationships between variables, fit statistical models and interpret their results using R.
 
 ---
+
+Note: Sections 3, 4, and 5 will be described briefly, depending on the time available, as the main focus is Exploratory Data Analysis.
 
 ## References
 
