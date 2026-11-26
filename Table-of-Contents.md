@@ -39,10 +39,6 @@ This section introduces a structured approach to examining datasets, summarising
 
 ### 2.1 Exploring a New Dataset — *Coding*
 
-- **2.1.1** General Strategy
-- **2.1.2** Examining Basic Characteristics
-- **2.1.3** Variable Types
-
 ### 2.2 Summarising Numerical Data — *Coding*
 
 ### 2.3 Anomalies in Numerical Data — *Coding*
