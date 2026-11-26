@@ -37,7 +37,7 @@ This section introduces the purpose of data analysis, fundamental concepts and t
 
 This section introduces a structured approach to examining datasets, summarising numerical information, detecting anomalies and investigating relationships between variables.
 
-### 2.1 Exploring a New Dataset
+### 2.1 Exploring a New Dataset — *Coding*
 
 - **2.1.1** General Strategy
 - **2.1.2** Examining Basic Characteristics
