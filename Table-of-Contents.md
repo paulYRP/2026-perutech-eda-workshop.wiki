@@ -16,16 +16,16 @@ This section introduces the purpose of data analysis, fundamental concepts and t
 
 ### 1.1 Why Do We Need to Analyse Data?
 
-### 1.2 A General View
+### 1.2 A General View — *Coding*
 
 - **1.2.1** Data
 - **1.2.2** Exploratory Analysis
-- **1.2.3** Computers, Software and R — *Coding*
+- **1.2.3** Computers, Software and R 
 
-### 1.3 Graphics in R
+### 1.3 Graphics in R — *Coding*
 
 - **1.3.1** Exploratory vs Explanatory Graphics
-- **1.3.2** Graphical Systems in R — *Coding*
+- **1.3.2** Graphical Systems in R 
 
 ---
 
